@@ -1,6 +1,5 @@
 import { createBrowserRouter } from "react-router-dom";
 import { App } from "../App";
-import { NotFoundPage } from "../pages/NotFoundPage/NotFoundPage";
 
 export const router = createBrowserRouter([
   {
