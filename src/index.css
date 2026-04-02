@@ -1,4 +1,3 @@
-/* Base reset */
 *,
 *::before,
 *::after {
@@ -14,7 +13,7 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
   line-height: 1.5;
-  background: #0b1220; /* щоб не було білого фону */
+  background: #0b1220;
   color: #e7edf7;
 }
 

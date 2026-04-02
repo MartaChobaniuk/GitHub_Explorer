@@ -1,0 +1,32 @@
+.error-state {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  margin-top: 12px;
+
+  border-radius: 14px;
+  border: 1px solid rgba(255, 80, 80, 0.35);
+  background: rgba(255, 80, 80, 0.08);
+}
+
+.error-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.error-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.error-title {
+  font-weight: 700;
+  color: #ff6b6b;
+}
+
+.error-message {
+  font-size: 14px;
+  opacity: 0.9;
+}

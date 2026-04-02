@@ -1,0 +1,98 @@
+.user-page {
+  max-width: 720px;
+  display: grid;
+  gap: 16px;
+}
+
+.user-top {
+  display: grid;
+  gap: 6px;
+}
+
+.back-link {
+  opacity: 0.8;
+  text-decoration: none;
+  color: inherit;
+  width: fit-content;
+}
+
+.user-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.user-subtitle {
+  opacity: 0.8;
+}
+
+.profile-card {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(255,255,255,0.04);
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+}
+
+.profile-info {
+  display: grid;
+  gap: 4px;
+}
+
+.profile-name {
+  font-weight: 800;
+}
+
+.profile-bio {
+  opacity: 0.85;
+  font-size: 14px;
+}
+
+.profile-link {
+  opacity: 0.85;
+  color: inherit;
+  text-decoration: underline;
+  width: fit-content;
+}
+
+.repos {
+  display: grid;
+  gap: 10px;
+}
+
+.repo-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(255,255,255,0.04);
+}
+
+.repo-name {
+  font-weight: 800;
+}
+
+.repo-desc {
+  opacity: 0.85;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.repo-meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  opacity: 0.8;
+  font-size: 13px;
+  margin-top: 6px;
+}
